@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Aman and Shaziya//Walima Invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aman-shaziya-walima-20270103@invite
+DTSTAMP:20261210T000000Z
+DTSTART:20270103T133000Z
+DTEND:20270103T173000Z
+SUMMARY:Walima of Aman & Shaziya Bano
+LOCATION:Premier Marriage Ground 1\, Behind Premier Exotica\, Kurla West\, Mumbai 400070
+DESCRIPTION:Dawat-e-Walima\, Insha Allah. 7:00 pm to 11:00 pm.
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Walima of Aman & Shaziya Bano is tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
